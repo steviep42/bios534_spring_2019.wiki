@@ -43,3 +43,7 @@ Anaconda comes with the Pycharm IDE but you can use any editor you wish such as 
       [I 18:26:31.509 NotebookApp]  or http://127.0.0.1:8888/?token=957c5cf724b3d71d67f31654f34e04d71f8ea8853a
 
 [[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/jupyt.png]]
+
+### Anaconda Navigator
+
+As part of the Anaconda installation you get something called the "Anaconda Navagitor" which, if you click, will allow you to launch Jupyter notebooks or a command line by clicking install packages 
