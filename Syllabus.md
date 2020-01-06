@@ -64,6 +64,3 @@ You are bound by Emory University’s Student Honor and Conduct Code. RSPH requi
 
 The RSPH Honor Code states: “Plagiarism is the act of presenting as one’s own work the expression, words, or ideas of another person whether published or unpublished (including the work of another student). A writer’s work should be regarded as his/her own property.” (http://www.sph.emory.edu/cms/current_students/enrollment_services/honor_code.html)
 
-
-## COURSE CALENDAR AND OUTLINE
-
