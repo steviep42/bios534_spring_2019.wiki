@@ -44,3 +44,4 @@ To start a Jupyter notebook do the following:
       [I 18:26:31.509 NotebookApp] http://localhost:8888/?token=957c5cf724b3d71d67f31654f34e04d71f8ea8853aaf5b16
       [I 18:26:31.509 NotebookApp]  or http://127.0.0.1:8888/?token=957c5cf724b3d71d67f31654f34e04d71f8ea8853a
 
+[[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/jupyt.png]]
