@@ -21,7 +21,9 @@ Python can be installed on all major operating systems although it comes preinst
 
 [[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/python3.png]]
 
-Another advantage of using Anaconda is that is comes prepackaged with most of the machine learning packages you will need to execute code in this course. After the installation, the python installation will be available at the command line. Anaconda comes with the Pycharm IDE but you can use any editor you wish such as Atom of the MS Visual Code Studio. Anaconda installs Python 3.7 and supporting packages into your home folder. On OSX it will install into /Users/yourname/opt 
+Another advantage of using Anaconda is that is comes prepackaged with most of the machine learning packages you will need to execute code in this course. After the installation, the python installation will be available at the command line. Anaconda comes with the Pycharm IDE but you can use any editor you wish such as Atom of the MS Visual Code Studio. A popular choice is the user of Jupyter Notebooks. 
+
+Anaconda installs Python 3.7 and supporting packages into your home folder. On OSX it will install into /Users/yourname/opt 
 
       (base) steves-mbp-2:~ esteban$ which python
        /Users/esteban/opt/anaconda3/bin/python
@@ -31,3 +33,14 @@ Another advantage of using Anaconda is that is comes prepackaged with most of th
       [Clang 4.0.1 (tags/RELEASE_401/final)] :: Anaconda, Inc. on darwin
       Type "help", "copyright", "credits" or "license" for more information.
       >>> 
+
+To start a Jupyter notebook do the following:
+
+      $ jupyter notebook
+      [I 18:26:31.506 NotebookApp] JupyterLab extension loaded from /Users/esteban/opt/anaconda3
+      [I 18:26:31.506 NotebookApp] JupyterLab application directory is /Users/esteban/opt/
+      [I 18:26:31.509 NotebookApp] Serving notebooks from local directory: /Users/esteban
+      [I 18:26:31.509 NotebookApp] The Jupyter Notebook is running at:
+      [I 18:26:31.509 NotebookApp] http://localhost:8888/?token=957c5cf724b3d71d67f31654f34e04d71f8ea8853aaf5b16
+      [I 18:26:31.509 NotebookApp]  or http://127.0.0.1:8888/?token=957c5cf724b3d71d67f31654f34e04d71f8ea8853a
+
