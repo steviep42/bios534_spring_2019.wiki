@@ -4,6 +4,8 @@
 
 * [Schedule](Schedule)
 
+* [Technical Requirements](Technical Requirements)
+
 ### Instructor
 
 * [Tianwei Yu](tianwei.yu@emory.edu)
