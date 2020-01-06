@@ -27,6 +27,8 @@ The grade assignment will be based on:
 
 The course will be organized into weekly lectures consisting of a combination of electronic slides, whiteboard problem solving, and computational demonstrations. Students are expected to ask and answer questions in class. 
 
+[[https://github.com/steviep42/bios534_spring_2019/blob/master/images/course_struct.png]]
+
 ## Course Policies
 
 Students are expected to attend lectures and ask questions during class. After taking the course, the students are expected to have working knowledge the following areas: 
