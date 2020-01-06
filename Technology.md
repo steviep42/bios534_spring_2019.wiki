@@ -15,3 +15,6 @@ While the Base R package comes with a built in Graphical User Interface, the R S
 [[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/rstudio.png]]
 
 
+## Python
+
+Python comes preinstalled on Apple OSX machines although students should use Anaconda to help manage their Python environment since it sets up a virtual environment independently of the natively install Python. 
