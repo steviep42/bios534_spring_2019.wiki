@@ -4,7 +4,7 @@ This course involves the use of the R and Python languages along with supporting
 
 ### Installing R
 
-If you have a recent version (less than a year) of R already installed then you should be fine. If you don't yet have R installed then proceed to http://cran.rstudio.com and select the link appropriate for your operating system
+If you have a recent version (less than a year) of R already installed then you should be fine. If you don't yet have R installed then proceed to http://cran.rstudio.com and select the link appropriate for your operating system. After the package has downloaded then double-click it to complete the installation.
 
 [[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/install_R.png]]
 
