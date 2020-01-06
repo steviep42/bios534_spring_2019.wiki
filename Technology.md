@@ -6,9 +6,12 @@ This course involves the use of the R and Python languages along with supporting
 
 If you have a recent version (less than a year) of R already installed then you should be fine. If you don't yet have R installed then proceed to http://cran.rstudio.com and select the link appropriate for your operating system
 
-[[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/install_r.png]]
+[[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/install_R.png]]
 
 ### R Studio
 
 While the Base R package comes with a built in Graphical User Interface, the R Studio IDE is the preferred GUI for managing your work in R. It provides an excellent environment for developing code. If you already have a working installation of R Studio then there is no need to do anything. If you do not yet have R Studio installed then [go here](https://rstudio.com/products/rstudio/download/#download) and select the link appropriate for your operating system. Once the package has been downloaded then double click it to complete the installation. 
+
+[[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/rstudio.png]]
+
 
