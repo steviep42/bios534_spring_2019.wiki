@@ -4,7 +4,7 @@
 
 * [Schedule](Schedule)
 
-* [Technical Requirements](Technical Requirements)
+* [Technology](Technology)
 
 ### Instructor
 
