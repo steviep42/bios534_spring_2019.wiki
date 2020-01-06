@@ -42,11 +42,12 @@ Students are expected to attend lectures and ask questions during class. After t
   - Python Machine Learning. Raschka & Mirjalili
 
 Other references: 
-	Pattern classification. Duda, Hart & Stork. 
-	Data clustering: theory, algorithms and application. Gan, Ma & Wu. 
-	An introduction to Statistical Learning: with Applications in R. James, Witten, Hastie, Tibshirani.
 
-As the instructor of this course I endeavor to provide an inclusive learning environment. However, if you experience barriers to learning in this course, do not hesitate to discuss them with me and the Office for Equity and Inclusion, 404-727-9877.  
+  - Pattern classification. Duda, Hart & Stork. 
+  - Data clustering: theory, algorithms and application. Gan, Ma & Wu. 
+  - An introduction to Statistical Learning: with Applications in R. James, Witten, Hastie, Tibshirani.
+
+The instructors which to provide an inclusive learning environment. However, if you experience barriers to learning in this course, do not hesitate to discuss them with us and the Office for Equity and Inclusion, 404-727-9877.  
 
 ## RSPH Policies
 
