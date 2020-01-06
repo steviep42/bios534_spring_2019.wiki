@@ -1,19 +1,20 @@
 # BIOS 534 - Machine Learning
 
-## COURSE DESCRIPTION 
+## Course Description
 
 This course covers fundamental machine learning theory, method, algorithms and techniques. The topics include basic theory, classification methods, model generalization, clustering, and dimension reduction. The material will be conveyed by a series of lectures and projects.
 
-## MPH/MSPH FOUNDATIONAL COMPETENCIES:
+## MPH/MSPH Foundational Competencies:
 
  - Analyze quantitative and qualitative data using biostatistics, informatics, computer-based  programming and software, as appropriate
  - Select communication strategies for different audiences and sectors 
 
-## CONCENTRATION COMPETENCIES:
+## Concentration Competencies:
+
  - Use statistical software for data management and exploratory data analysis. 
  - Communicate the results of statistical analyses to a broad audience.
  
-## EVALUATION
+## Evaluation
 
 The grade assignment will be based on:
 
@@ -24,11 +25,11 @@ Midterm exam (30%)
 	Three projects (20% each). 	
 
 
-## COURSE STRUCTURE
+## Course Structure
 
 The course will be organized into weekly lectures consisting of a combination of electronic slides, whiteboard problem solving, and computational demonstrations. Students are expected to ask and answer questions in class. 
 
-## COURSE POLICIES
+## Course Policies
 
 Students are expected to attend lectures and ask questions during class. After taking the course, the students are expected to have working knowledge the following areas: 
 
@@ -49,9 +50,9 @@ Other references:
 
 As the instructor of this course I endeavor to provide an inclusive learning environment. However, if you experience barriers to learning in this course, do not hesitate to discuss them with me and the Office for Equity and Inclusion, 404-727-9877.  
 
-## RSPH POLICIES
+## RSPH Policies
 
-Accessibility and Accommodations
+### Accessibility and Accommodations
 
 Accessibility Services works with students who have disabilities to provide reasonable accommodations. In order to receive consideration for reasonable accommodations, you must contact the Office of Accessibility Services (OAS). It is the responsibility of the student to register with OAS. Please note that accommodations are not retroactive and that disability accommodations are not provided until an accommodation letter has been processed. 
 
