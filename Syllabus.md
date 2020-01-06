@@ -18,11 +18,9 @@ This course covers fundamental machine learning theory, method, algorithms and t
 
 The grade assignment will be based on:
 
-	Participation in class and discussions (10%);
-
-Midterm exam (30%) 
-
-	Three projects (20% each). 	
+  - Participation in class and discussions (10%);
+  - Midterm exam (30%) 
+  - Three projects (20% each)	
 
 
 ## Course Structure
