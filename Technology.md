@@ -17,4 +17,5 @@ While the Base R package comes with a built in Graphical User Interface, the R S
 
 ## Python
 
-Python can be installed on all major operating systems although it comes preinstalled on Apple OSX machines. However students should use the Anaconda to help manage their Python environment since it sets up a virtual environment that does not interfere with any version of Python already installed. Another advantage of using Anaconda is that is comes prepackaged with most of the machine learning packages you will need to execute code in this course. Proceed to the [Anaconda site](https://www.anaconda.com/distribution/) and select Python 3.7 for your operating system. Once downloaded, double click the installer. 
+Python can be installed on all major operating systems although it comes preinstalled on Apple OSX machines. However students should use the Anaconda to help manage their Python environment since it sets up a virtual environment that does not interfere with any version of Python already installed. Another advantage of using Anaconda is that is comes prepackaged with most of the machine learning packages you will need to execute code in this course. Proceed to the [Anaconda site](https://www.anaconda.com/distribution/) and select the GUI package for Python 3.7 appropriate for your operating system. Once downloaded, double click the installer. 
+
