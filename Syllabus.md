@@ -56,7 +56,7 @@ Accessibility Services works with students who have disabilities to provide reas
 
 Students who registered with OAS and have a letter outlining their academic accommodations are strongly encouraged to coordinate a meeting time with me to discuss a protocol to implement the accommodations as needed throughout the semester. This meeting should occur as early in the semester as possible.  
 
-Contact Accessibility Services for more information at (404) 727-9877 or accessibility@emory.edu. Additional information is available at the OAS website at http://equityandinclusion.emory.edu/access/students/index.html
+Contact Accessibility Services for more information at (404) 727-9877 or accessibility@emory.edu. Additional information is available at the [OAS website](http://equityandinclusion.emory.edu/access/students/index.html)
 
 ## Honor Code
 
