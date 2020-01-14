@@ -2,7 +2,7 @@
 |                             |                                                               | 
 | ----------------------------|---------------------------------------------------------------| 
 | **Course Title**            | Machine Learning                                         | 
-| **Instructors**             | Zhaohui “Steve” Qin, Tianwei Yu, Steve Pittard                               |
+| **Instructors**             | [Zhaohui “Steve” Qin](mailto:Zhaohui.qin@emory.edu), [Tianwei Yu](tianwei.yu@emory.edu), [Steve Pittard](mailto:wsp@emory.edu)                               |
 | **Location**                | CNR Auditorium                                    |  
 | **Class Schedule**          | Tuesday and Thursday, 4:00 - 5:20 PM                 |
 | **Teaching Assistants** | Yanting Huang, Sohail Nizam | 
