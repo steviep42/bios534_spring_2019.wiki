@@ -1,11 +1,7 @@
 # BIOS 534 - Machine Learning
 
-### Department: BIOS											
-### Course Number: 534	             
-### Credit Hours: 3		
-### SEMESTER: Spring 2020
+# SEMESTER: Spring 2020
 
-### COURSE TITLE: Machine Learning
 
 ### CLASS HOURS AND LOCATION: Tuesday and Thursday, 4:00-5:20pm CNR Auditorium
 
