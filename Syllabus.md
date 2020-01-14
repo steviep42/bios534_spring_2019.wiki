@@ -1,5 +1,30 @@
 # BIOS 534 - Machine Learning
 
+### DEPARTMENT: BIOS											
+## COURSE NUMBER: 534	             
+## CREDIT HOURS: 3			SEMESTER: Spring 2020
+
+## COURSE TITLE: Machine Learning
+
+## CLASS HOURS AND LOCATION: Tuesday and Thursday, 4:00-5:20pm CNR Auditorium
+
+## INSTRUCTOR: Zhaohui “Steve” Qin, Tianwei Yu, Steve Pittard
+
+## TEACHING ASSISTANTS: Yanting Huang, Sohail Nizam
+
+## INSTRUCTOR CONTACT INFORMATION
+
+EMAIL: Zhaohui.qin@emory.edu
+PHONE: (404) 712 9576
+OFFICE: GCR 338
+SCHOOL ADDRESS OR MAILBOX LOCATION: 1518-002-3AA
+
+
+OFFICE HOURS 
+
+	By appointment.  
+
+
 ## Course Description
 
 This course covers fundamental machine learning theory, method, algorithms and techniques. The topics include basic theory, classification methods, model generalization, clustering, and dimension reduction. The material will be conveyed by a series of lectures and projects.
