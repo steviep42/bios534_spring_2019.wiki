@@ -1,25 +1,24 @@
 # BIOS 534 - Machine Learning
 
-# SEMESTER: Spring 2020
+## Course Information
+|                             |                                                               | 
+| ----------------------------|---------------------------------------------------------------| 
+| **Course Title**            | Machine Learning                                         | 
+| **Instructor**             | Zhaohui “Steve” Qin                                  |
+| **Location**                | CNR Auditorium                                    |  
+| **Class Schedule**          | Tuesday and Thursday, 4:00 - 5:20 PM                 |
+| **Teaching Assistans** | Yanting Huang, Sohail Nizam | 
+  
 
+## INSTRUCTOR CONTACT INFORMATION
 
-### CLASS HOURS AND LOCATION: Tuesday and Thursday, 4:00-5:20pm CNR Auditorium
-
-### INSTRUCTOR: Zhaohui “Steve” Qin, Tianwei Yu, Steve Pittard
-
-### TEACHING ASSISTANTS: Yanting Huang, Sohail Nizam
-
-### INSTRUCTOR CONTACT INFORMATION
-
-EMAIL: Zhaohui.qin@emory.edu
-PHONE: (404) 712 9576
-OFFICE: GCR 338
-SCHOOL ADDRESS OR MAILBOX LOCATION: 1518-002-3AA
-
-
-OFFICE HOURS 
-
-	By appointment.  
+|                             |                                                               | 
+| ----------------------------|---------------------------------------------------------------| 
+| **Email**            |           Zhaohui.qin@emory.edu                             | 
+| **Phone**             |    (404) 712 9576                              |
+| **Office**                |   GCR 338                                  |  
+| **School Address / Mailbox Location**          | 1518-002-3AA                |
+| **Office Hours** | By Appointment |
 
 
 ## Course Description
