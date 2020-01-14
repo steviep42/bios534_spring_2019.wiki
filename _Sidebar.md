@@ -1,9 +1,7 @@
 ### BIOS 534 - Machine Learning
 
 * [Syllabus](Syllabus)
-
 * [Schedule](Schedule)
-
 * [Technology](Technology)
 
 ### Instructor
