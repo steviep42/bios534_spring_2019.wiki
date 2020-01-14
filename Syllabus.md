@@ -2,7 +2,7 @@
 |                             |                                                               | 
 | ----------------------------|---------------------------------------------------------------| 
 | **Course Title**            | Machine Learning                                         | 
-| **Instructor**             | Zhaohui “Steve” Qin                                  |
+| **Instructors**             | Zhaohui “Steve” Qin, Tianwei Yu, Steve Pittard                               |
 | **Location**                | CNR Auditorium                                    |  
 | **Class Schedule**          | Tuesday and Thursday, 4:00 - 5:20 PM                 |
 | **Teaching Assistants** | Yanting Huang, Sohail Nizam | 
