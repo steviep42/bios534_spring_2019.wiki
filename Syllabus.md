@@ -1,18 +1,19 @@
 # BIOS 534 - Machine Learning
 
-### DEPARTMENT: BIOS											
-## COURSE NUMBER: 534	             
-## CREDIT HOURS: 3			SEMESTER: Spring 2020
+### Department: BIOS											
+### Course Number: 534	             
+### Credit Hours: 3		
+### SEMESTER: Spring 2020
 
-## COURSE TITLE: Machine Learning
+### COURSE TITLE: Machine Learning
 
-## CLASS HOURS AND LOCATION: Tuesday and Thursday, 4:00-5:20pm CNR Auditorium
+### CLASS HOURS AND LOCATION: Tuesday and Thursday, 4:00-5:20pm CNR Auditorium
 
-## INSTRUCTOR: Zhaohui “Steve” Qin, Tianwei Yu, Steve Pittard
+### INSTRUCTOR: Zhaohui “Steve” Qin, Tianwei Yu, Steve Pittard
 
-## TEACHING ASSISTANTS: Yanting Huang, Sohail Nizam
+### TEACHING ASSISTANTS: Yanting Huang, Sohail Nizam
 
-## INSTRUCTOR CONTACT INFORMATION
+### INSTRUCTOR CONTACT INFORMATION
 
 EMAIL: Zhaohui.qin@emory.edu
 PHONE: (404) 712 9576
