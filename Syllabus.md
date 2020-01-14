@@ -7,10 +7,10 @@
 | **Instructor**             | Zhaohui “Steve” Qin                                  |
 | **Location**                | CNR Auditorium                                    |  
 | **Class Schedule**          | Tuesday and Thursday, 4:00 - 5:20 PM                 |
-| **Teaching Assistans** | Yanting Huang, Sohail Nizam | 
+| **Teaching Assistants** | Yanting Huang, Sohail Nizam | 
   
 
-## INSTRUCTOR CONTACT INFORMATION
+## Instructor Contact Information
 
 |                             |                                                               | 
 | ----------------------------|---------------------------------------------------------------| 
@@ -23,7 +23,7 @@
 
 ## Course Description
 
-This course covers fundamental machine learning theory, method, algorithms and techniques. The topics include basic theory, classification methods, model generalization, clustering, and dimension reduction. The material will be conveyed by a series of lectures and projects.
+This course covers fundamental machine learning theory, method, algorithms and techniques. The topics include basic theory, classification methods, model generalization, clustering, and dimension reduction. The material will be conveyed by a series of lectures and homeworks/projects.
 
 ## MPH/MSPH Foundational Competencies:
 
@@ -35,6 +35,9 @@ This course covers fundamental machine learning theory, method, algorithms and t
  - Use statistical software for data management and exploratory data analysis. 
  - Communicate the results of statistical analyses to a broad audience.
  
+## Github Site
+   https://github.com/steviep42/bios534_spring_2020/
+
 ## Evaluation
 
 The grade assignment will be based on:
